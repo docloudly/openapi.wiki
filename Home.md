@@ -13,8 +13,7 @@
 第一版
 
 #### 联调环境说明
-
-* 测试地址：https://int-open.ddyc.com
+*暂不提供测试环境，账号开通请联系：bd@docloud.vip**
 * 正式地址：https://openapi.ddyc.com
 
 #### 接口请求说明
