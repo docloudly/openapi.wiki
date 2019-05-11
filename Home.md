@@ -16,7 +16,7 @@
 
 #### 联调环境说明
 *暂不提供测试环境*
-* 正式地址：https://openapi.ddyc.com
+* 正式地址：https://openapi.docloud.vip
 
 #### 接口请求说明
 
@@ -43,5 +43,5 @@
 
 示例：
 ```
-https://int-open.ddyc.com:8443/sign/test?city=1&name=demo&app_key=TEST&timestamp=1472031147156&sign=0222A1A6CBB75EE48F3746CC17982127
+https://openapi.docloud.vip/sign/test?city=1&name=demo&app_key=TEST&timestamp=1472031147156&sign=0222A1A6CBB75EE48F3746CC17982127
 ```
