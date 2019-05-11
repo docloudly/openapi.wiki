@@ -1,6 +1,6 @@
 >账号开通请联系：
-邮箱：bd@docloud.vip
-QQ：
+>邮箱：bd@docloud.vip
+>QQ：
 
 #### 变更日志
 **2016-12-19**
